@@ -1,0 +1,8 @@
+.build/
+dist/
+.DS_Store
+Package.resolved
+.codex/
+design.pen
+.swiftpm/
+*.xcodeproj

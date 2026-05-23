@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="baseFill" x1="512" y1="72" x2="512" y2="952" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d8dde2"/>
+      <stop offset="0.5" stop-color="#c9d0d6"/>
+      <stop offset="1" stop-color="#b7c0c8"/>
+    </linearGradient>
+    <linearGradient id="panelFill" x1="512" y1="188" x2="512" y2="836" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f0f1f2"/>
+    </linearGradient>
+    <linearGradient id="greenFill" x1="610" y1="372" x2="812" y2="652" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#85d39a"/>
+      <stop offset="1" stop-color="#4fb86f"/>
+    </linearGradient>
+    <filter id="baseShadow" x="-10%" y="-8%" width="120%" height="124%">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#25313d" flood-opacity="0.24"/>
+    </filter>
+    <filter id="panelShadow" x="-20%" y="-16%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="13" stdDeviation="15" flood-color="#1f2933" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#ffffff"/>
+  <rect
+    x="78"
+    y="78"
+    width="868"
+    height="868"
+    rx="192"
+    fill="url(#baseFill)"
+    stroke="#aeb7c0"
+    stroke-width="7"
+    filter="url(#baseShadow)"
+  />
+
+  <path
+    d="M302 190
+       C284 190 268 197 256 209
+       C244 221 237 237 237 255
+       L237 769
+       C237 795 252 818 275 829
+       C298 840 325 836 345 819
+       L492 694
+       C508 680 517 660 517 638
+       L517 585
+       C517 573 511 562 502 555
+       L455 517
+       C451 514 451 509 455 506
+       L502 468
+       C511 461 517 450 517 438
+       L517 386
+       C517 364 508 344 492 330
+       L345 205
+       C333 195 318 190 302 190 Z"
+    fill="url(#panelFill)"
+    stroke="#c9ced4"
+    stroke-width="5"
+    filter="url(#panelShadow)"
+  />
+
+  <path
+    d="M722 190
+       C740 190 756 197 768 209
+       C780 221 787 237 787 255
+       L787 769
+       C787 795 772 818 749 829
+       C726 840 699 836 679 819
+       L532 694
+       C516 680 507 660 507 638
+       L507 585
+       C507 573 513 562 522 555
+       L569 517
+       C573 514 573 509 569 506
+       L522 468
+       C513 461 507 450 507 438
+       L507 386
+       C507 364 516 344 532 330
+       L679 205
+       C691 195 706 190 722 190 Z"
+    fill="url(#panelFill)"
+    stroke="#c9ced4"
+    stroke-width="5"
+    filter="url(#panelShadow)"
+  />
+
+  <path
+    d="M620 471
+       C609 480 602 494 602 512
+       C602 530 609 544 620 553
+       L787 688
+       L787 336 Z"
+    fill="url(#greenFill)"
+    stroke="#3c9d5a"
+    stroke-width="5"
+  />
+
+  <path
+    d="M510 435
+       C507 453 500 468 487 479
+       L450 512
+       L487 545
+       C500 556 507 571 510 589"
+    fill="none"
+    stroke="#8d98a3"
+    stroke-linecap="round"
+    stroke-width="6"
+    opacity="0.36"
+  />
+  <path
+    d="M514 435
+       C517 453 524 468 537 479
+       L574 512
+       L537 545
+       C524 556 517 571 514 589"
+    fill="none"
+    stroke="#8d98a3"
+    stroke-linecap="round"
+    stroke-width="6"
+    opacity="0.36"
+  />
+</svg>
